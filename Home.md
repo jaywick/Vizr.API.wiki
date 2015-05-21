@@ -1,1 +1,1 @@
-Welcome to the Vizr.API wiki!
+#### Check out the [Getting Started](https://github.com/jaywick/Vizr.API/wiki/Getting-Started) guide!
